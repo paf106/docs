@@ -1,1 +1,5 @@
-- [ ] Mirar locker dentro del aeropuerto
+- [ ] Mirar locker dentro del aeropuerto → ver [[Maletas y consigna]]
+	- Día 1 (llegada 6:30, check-in 15:00): mejor las **taquillas CP de la estación de Rossio**. Las del aeropuerto obligan a volver a recoger las maletas.
+	- Día 5: **taquillas del aeropuerto** (planta de salidas, fuera de la T1, 24h, desde 3,60 €/3h) y tarde en Parque das Nações.
+- [ ] Preguntar al anfitrión / Kelly Pastelaria si se pueden dejar las maletas el viernes por la mañana
+- [ ] Llevar monedas para las taquillas
