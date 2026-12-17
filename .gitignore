@@ -1,0 +1,45 @@
+# Obsidian: estado local de cada dispositivo
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/workspace*.json
+**/.obsidian/cache
+**/.obsidian/plugins/*/data.json.bak
+**/.trash/
+
+# Obsidian Git: logs locales
+**/.obsidian/plugins/obsidian-git/*.log
+
+# macOS / iOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+Icon?
+
+# Android
+.thumbnails/
+.nomedia
+.Trashed-*
+.pending-*
+.trashed-*
+
+# Syncthing (por si se usa en Android)
+.stfolder/
+.stignore
+.stversions/
+.syncthing.*
+*.sync-conflict-*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+desktop.ini

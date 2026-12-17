@@ -1,0 +1,1 @@
+- [ ] Mirar locker dentro del aeropuerto
